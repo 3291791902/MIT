@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+outputs/
+MIT_Forward/outputs/
+gendata/outputs/
+
+*.pt
+*.pth
+*.png
+*.html
+
+.vscode/
